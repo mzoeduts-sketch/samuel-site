@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Samuel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="logo">Samuel<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav-cta active" style="color:white !important;">Get a quote</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<header class="page-hero wrap">
+  <div class="eyebrow">Contact</div>
+  <h1 class="section-title" style="font-size:clamp(2rem,4vw,2.8rem); max-width:640px;">Tell me about your business. I'll reply with a quote.</h1>
+  <p class="section-lede">No account needed, no sales calls — just a straightforward reply, usually the same day.</p>
+</header>
+
+<section style="padding-top:24px;">
+  <div class="wrap contact-grid">
+    <form class="contact-form card reveal" id="quoteForm">
+      <div class="field">
+        <label for="name">Your name</label>
+        <input type="text" id="name" required placeholder="e.g. Thabo Nkosi">
+      </div>
+      <div class="field">
+        <label for="business">Business name</label>
+        <input type="text" id="business" placeholder="e.g. Thabo's Barbershop">
+      </div>
+      <div class="field">
+        <label for="need">What do you need?</label>
+        <select id="need">
+          <option>A new website</option>
+          <option>A redesign of my current site</option>
+          <option>A custom tool or app</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="details">Tell me a bit more</label>
+        <textarea id="details" placeholder="What does your business do, and what would you like your site to help with?"></textarea>
+      </div>
+      <div class="field">
+        <label for="contactMethod">Best way to reach you</label>
+        <input type="text" id="contactMethod" placeholder="Email or WhatsApp number">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send my details</button>
+    </form>
+
+    <div class="contact-info-card reveal">
+      <div class="card">
+        <div class="contact-info-row">
+          <div class="icon-badge" style="margin-bottom:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/27674461156" target="_blank" rel="noopener">Message me directly →</a>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="contact-info-row">
+          <div class="icon-badge" style="margin-bottom:0;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:samzokuthula@gmail.com">samzokuthula@gmail.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="background:var(--bg-soft); border-color:var(--line);">
+        <p style="font-size:0.9rem; color:var(--muted);">Prefer to skip the form? WhatsApp is usually the fastest way to get a reply.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <div class="logo">Samuel<span>.</span></div>
+      <p style="margin-top:14px; max-width:260px; font-size:13.5px;">Websites and simple apps for small businesses, built from scratch.</p>
+    </div>
+    <div class="foot-cols">
+      <div class="foot-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="mailto:samzokuthula@gmail.com">samzokuthula@gmail.com</a></li>
+          <li><a href="https://wa.me/27674461156" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">© 2026 Samuel. Built from scratch, of course.</div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  document.getElementById('quoteForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value;
+    const business = document.getElementById('business').value;
+    const need = document.getElementById('need').value;
+    const details = document.getElementById('details').value;
+    const contactMethod = document.getElementById('contactMethod').value;
+    const subject = encodeURIComponent(`Website quote request — ${business || name}`);
+    const body = encodeURIComponent(
+`Name: ${name}
+Business: ${business}
+Need: ${need}
+Details: ${details}
+Best way to reach me: ${contactMethod}`
+    );
+    window.location.href = `mailto:samzokuthula@gmail.com?subject=${subject}&body=${body}`;
+  });
+</script>
+</body>
+</html>
